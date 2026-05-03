@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V1ZOR TECHNO — Сервис и Настройка ПК</title>
+    <style>
+        :root {
+            --bg-color: #0a0e14;
+            --card-bg: #161b22;
+            --accent-blue: #00d2ff;
+            --text-main: #e6edf3;
+            --text-dim: #8b949e;
+            --brand-color: #58a6ff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #161b22 0%, #0a0e14 100%);
+            border-bottom: 1px solid #30363d;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.2);
+            border-color: var(--accent-blue);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+            flex-grow: 1;
+        }
+
+        .brand-tag {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: var(--brand-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .price {
+            display: inline-block;
+            background: rgba(0, 210, 255, 0.1);
+            color: var(--accent-blue);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin: 0 0 5px 0;
+            font-size: 1.4rem;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0 0;
+        }
+
+        .card li {
+            color: var(--text-dim);
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-blue);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #30363d;
+            color: var(--text-dim);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>V1ZOR TECHNO</h1>
+    <p>Профессиональный сервис и настройка компьютерной техники</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+
+        <div class="card">
+            <img src="1.jpg" alt="Установка Windows">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Установка Windows</h3>
+                <div class="price">7 000 ₸</div>
+                <ul>
+                    <li>Чистая система: Установка быстрой версии ОС [cite: 5]</li>
+                    <li>Активация: Сразу готова к работе [cite: 6]</li>
+                    <li>Стабильность: Тонкая настройка под железо [cite: 6]</li>
+                    <li>Идеально для новых ПК [cite: 7]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="2.jpg" alt="Windows + Драйвера">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Windows + драйвера</h3>
+                <div class="price">9 000 ₸</div>
+                <ul>
+                    <li>Чистая Windows с активацией + драйверы [cite: 1]</li>
+                    <li>Звук, сеть и видеокарта на 100% [cite: 2]</li>
+                    <li>Оптимизация для игр [cite: 3]</li>
+                    <li>Без синих экранов и ошибок [cite: 2]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="3.jpg" alt="Полная настройка">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Полная настройка</h3>
+                <div class="price">12 000 ₸</div>
+                <ul>
+                    <li>Windows, драйверы, софт и оптимизация [cite: 9]</li>
+                    <li>Браузеры, офис, кодеки «под ключ» [cite: 10]</li>
+                    <li>Отключение «шпионских» функций [cite: 11]</li>
+                    <li>Максимальное быстродействие [cite: 10]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="4.jpg" alt="Ускорение">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Ускорение системы</h3>
+                <div class="price">5 000 ₸</div>
+                <ul>
+                    <li>Оптимизация настроек для быстрой работы [cite: 13]</li>
+                    <li>Чистка автозагрузки и удаление мусора [cite: 13, 14]</li>
+                    <li>Контроль температуры и перегрева [cite: 14]</li>
+                    <li>Стабильная работа без зависаний [cite: 15]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="5.jpg" alt="Вирусы">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Чистка от вирусов</h3>
+                <div class="price">4 000 ₸</div>
+                <ul>
+                    <li>Удаление вирусов, троянов и шпионов [cite: 16]</li>
+                    <li>Лечение зараженных файлов [cite: 17]</li>
+                    <li>Удаление баннеров-вымогателей [cite: 17]</li>
+                    <li>Установка надежной защиты [cite: 18]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="6.jpg" alt="Пароль">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Сброс пароля</h3>
+                <div class="price">5 000 ₸</div>
+                <ul>
+                    <li>Быстрый сброс забытых паролей [cite: 19]</li>
+                    <li>Без потери личных данных [cite: 20]</li>
+                    <li>Учетки локальные и Microsoft [cite: 21]</li>
+                    <li>Гарантия конфиденциальности [cite: 22]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="7-8-9.jpg" alt="Данные">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Восстановление данных</h3>
+                <div class="price">от 3 000 ₸</div>
+                <ul>
+                    <li>Возвращаем фото, видео и документы [cite: 23]</li>
+                    <li>Настройка Wi-Fi и принтеров — 3 000 ₸ [cite: 25]</li>
+                    <li>Установка софта — 2 000–4 000 ₸ [cite: 24]</li>
+                    <li>Глубокий поиск на HDD (от 10 000 ₸) [cite: 26]</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="10.jpg" alt="Драйвера">
+            <div class="card-content">
+                <span class="brand-tag">V1ZOR TECHNO</span>
+                <h3>Установка драйверов</h3>
+                <div class="price">3 000 ₸</div>
+                <ul>
+                    <li>Чипсет, видео, звук, сеть и USB [cite: 28]</li>
+                    <li>Устранение ошибок оборудования [cite: 29]</li>
+                    <li>Поиск самых свежих версий ПО [cite: 30]</li>
+                    <li>Оптимальная работа в играх [cite: 29]</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 V1ZOR TECHNO. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
